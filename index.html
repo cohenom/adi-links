@@ -8,17 +8,21 @@
 <link rel="icon" href="img/icon-192.png">
 <style>
   * { box-sizing: border-box; }
-  body { margin: 0; background: #fff; color: #111; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  body { margin: 0; background: linear-gradient(180deg, #ffe9dc 0%, #fff 60%); min-height: 100vh; color: #111; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
          display: flex; justify-content: center; padding: 48px 16px; }
   main { width: 100%; max-width: 420px; text-align: center; }
-  img.pic { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; object-position: top; background: #eee; }
+  img.pic { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; object-position: top; background: #bfe3d4; border: 4px solid #e8825a; }
   h1 { margin: 12px 0 4px; font-size: 24px; }
   p { margin: 0 0 28px; color: #666; }
   nav { display: flex; flex-direction: column; gap: 12px; }
   a { display: block; padding: 16px; border: 1px solid #ddd; border-radius: 12px; color: #111; text-decoration: none;
       font-size: 17px; font-weight: 600; }
-  a:hover { border-color: #111; }
-  a.main { background: #111; border-color: #111; color: #fff; }
+  a:hover { filter: brightness(1.08); }
+  a.main { background: #e8825a; border-color: #e8825a; color: #fff; font-size: 19px; padding: 18px; }
+  a.cal { background: #fff; border-color: #e8825a; color: #c0603a; }
+  a.ig { background: linear-gradient(45deg, #f9a03f, #e1306c 55%, #833ab4); border: 0; color: #fff; }
+  a.tt { background: #111; border-color: #111; color: #fff; }
+  a.fb { background: #1877f2; border-color: #1877f2; color: #fff; }
 </style>
 </head>
 <body>
@@ -28,10 +32,10 @@
   <p>עיצוב שיער · בנימינה</p>
   <nav>
     <a class="main" href="https://search.google.com/local/writereview?placeid=ChIJocwuXREMHRURdDD3wC8wXzs">השאירו ביקורת בגוגל ★</a>
-    <a href="https://calmark.co.il/p/mUR9N">קביעת תור (Calmark)</a>
-    <!-- INSTAGRAM: <a href="https://www.instagram.com/HANDLE/">Instagram</a> -->
-    <!-- TIKTOK: <a href="https://www.tiktok.com/@HANDLE">TikTok</a> -->
-    <a href="https://www.facebook.com/frezura.adibensadon">Facebook</a>
+    <a class="cal" href="https://calmark.co.il/p/mUR9N">קביעת תור (Calmark)</a>
+    <a class="ig" href="https://www.instagram.com/adi_bensadon_barbershop/">Instagram</a>
+    <a class="tt" href="https://www.tiktok.com/@adibensadonbarbers">TikTok</a>
+    <a class="fb" href="https://www.facebook.com/frezura.adibensadon">Facebook</a>
   </nav>
 </main>
 </body>
